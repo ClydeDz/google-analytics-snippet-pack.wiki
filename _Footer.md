@@ -1,0 +1,1 @@
+Google Analytics Snippet Pack Copyright © 2018 [Clyde D'Souza](https://clydedsouza.net/)
