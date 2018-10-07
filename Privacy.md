@@ -1,0 +1,3 @@
+[Google Analytics Snippet Pack Visual Studio Extension](http://bit.ly/gaspvsix) doesn't ask or store any of your personal data. You can download and consume the product like any other apps available in the Marketplace.
+
+The [Google Analytics Snippet Pack Website](http://bit.ly/gaspvsix-web) uses Google Analytics to get insights on the number of visitors but doesn't store or use your personal data. For more information on how Google Analytics works, visit their [terms and conditions page here](https://www.google.com/analytics/terms/us.html).
