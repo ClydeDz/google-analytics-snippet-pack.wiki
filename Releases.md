@@ -1,0 +1,1 @@
+Visit the [release history page on GitHub](https://github.com/ClydeDz/google-analytics-snippet-pack/releases) for further details.
